@@ -1,0 +1,14 @@
+C:\Users\hola0\say_hello\bin\Debug\net10.0\say_hello.exe
+C:\Users\hola0\say_hello\bin\Debug\net10.0\say_hello.deps.json
+C:\Users\hola0\say_hello\bin\Debug\net10.0\say_hello.runtimeconfig.json
+C:\Users\hola0\say_hello\bin\Debug\net10.0\say_hello.dll
+C:\Users\hola0\say_hello\bin\Debug\net10.0\say_hello.pdb
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.AssemblyInfoInputs.cache
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.AssemblyInfo.cs
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.csproj.CoreCompileInputs.cache
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.dll
+C:\Users\hola0\say_hello\obj\Debug\net10.0\refint\say_hello.dll
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.pdb
+C:\Users\hola0\say_hello\obj\Debug\net10.0\say_hello.genruntimeconfig.cache
+C:\Users\hola0\say_hello\obj\Debug\net10.0\ref\say_hello.dll

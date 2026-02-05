@@ -1,0 +1,14 @@
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\bin\Debug\net10.0\MinAndPrimeChecker.exe
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\bin\Debug\net10.0\MinAndPrimeChecker.deps.json
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\bin\Debug\net10.0\MinAndPrimeChecker.runtimeconfig.json
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\bin\Debug\net10.0\MinAndPrimeChecker.dll
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\bin\Debug\net10.0\MinAndPrimeChecker.pdb
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.AssemblyInfoInputs.cache
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.AssemblyInfo.cs
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.csproj.CoreCompileInputs.cache
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.dll
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\refint\MinAndPrimeChecker.dll
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.pdb
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\MinAndPrimeChecker.genruntimeconfig.cache
+C:\Users\hola0\say_hello\tarea 2\MinAndPrimeChecker\obj\Debug\net10.0\ref\MinAndPrimeChecker.dll
